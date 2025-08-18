@@ -180,7 +180,7 @@ function startAutoRefresh() {
 
 // Reset and start countdown timer
 function resetTimer() {
-    countdown = 10;
+    countdown = 20;
     updateProgressBar();
     
     // Clear existing countdown
@@ -240,3 +240,4 @@ document.addEventListener('visibilitychange', () => {
         startAutoRefresh();
     }
 });
+
