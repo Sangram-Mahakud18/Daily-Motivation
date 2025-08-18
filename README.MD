@@ -183,3 +183,4 @@ If quotes stop loading:
 4. Try refreshing the page
 
 Enjoy building and customizing your Daily Motivation app with live API data! 🌟
+
