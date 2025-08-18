@@ -2,6 +2,10 @@
 
 A beautiful, interactive web application that displays motivational quotes from free APIs with smooth animations and modern design.
 
+## 🌐 Live Demo
+
+**Visit the app:** [Daily Motivation App](https://sangram-mahakud18.github.io/Daily-Motivation/)
+
 ## ✨ Features
 
 - **Live Motivational Quotes**: Fetches quotes from multiple free APIs for endless variety
@@ -25,7 +29,6 @@ A beautiful, interactive web application that displays motivational quotes from 
 ## 🌐 Free APIs Used
 
 The app automatically fetches quotes from these free APIs:
-
 - **Quotable.io** - High-quality quotes with authors
 - **ZenQuotes.io** - Inspirational and motivational quotes
 - **Type.fit** - Famous quotes collection
@@ -35,45 +38,41 @@ If any API fails, the app automatically falls back to others or uses built-in qu
 ## 🎨 Customization
 
 ### Adding New APIs
-
 Edit the `QUOTE_APIS` array in `script.js`:
 
 ```javascript
 const QUOTE_APIS = [
-  "https://api.quotable.io/random",
-  "https://zenquotes.io/api/random",
-  "https://type.fit/api/quotes",
-  "https://your-new-api.com/quotes", // Add your API
+    'https://api.quotable.io/random',
+    'https://zenquotes.io/api/random',
+    'https://type.fit/api/quotes',
+    'https://your-new-api.com/quotes'  // Add your API
 ];
 ```
 
 ### Adding Fallback Quotes
-
 Edit the `fallbackQuotes` array in `script.js`:
 
 ```javascript
 const fallbackQuotes = [
-  {
-    text: "Your new motivational quote here",
-    author: "Author Name",
-  },
-  // Add more quotes...
+    {
+        text: "Your new motivational quote here",
+        author: "Author Name"
+    },
+    // Add more quotes...
 ];
 ```
 
 ### Changing Colors
-
 Modify the CSS variables in `style.css`:
 
 ```css
 :root {
-  --accent-light: #ff69b4; /* Pink for light theme */
-  --accent-dark: #007bff; /* Blue for dark theme */
+    --accent-light: #ff69b4;  /* Pink for light theme */
+    --accent-dark: #007bff;   /* Blue for dark theme */
 }
 ```
 
 ### Adjusting Typing Speed
-
 Change the typing animation speed in `script.js`:
 
 ```javascript
@@ -81,12 +80,11 @@ setTimeout(type, 50); // Lower number = faster typing
 ```
 
 ### Changing Auto-refresh Time
-
 Modify the interval in `script.js`:
 
 ```javascript
 setInterval(() => {
-  // ... code
+    // ... code
 }, 10000); // 10 seconds (10000ms)
 ```
 
@@ -123,7 +121,6 @@ daily-motivation-app/
 ## 🎯 Learning Objectives
 
 This project is perfect for beginners learning:
-
 - HTML structure and semantics
 - CSS styling and animations
 - JavaScript fundamentals and modern features
@@ -150,7 +147,6 @@ This project is perfect for beginners learning:
 ## 📱 Mobile Responsive
 
 The app automatically adapts to different screen sizes:
-
 - Desktop: Full layout with side-by-side elements
 - Tablet: Adjusted spacing and font sizes
 - Mobile: Stacked layout for optimal mobile experience
@@ -158,7 +154,6 @@ The app automatically adapts to different screen sizes:
 ## 🎨 Theme System
 
 The app uses CSS custom properties (variables) for easy theming:
-
 - **Light Theme**: Clean white background with dark text
 - **Dark Theme**: Dark background with light text
 - **Accent Colors**: Pink and blue gradients that work in both themes
@@ -175,7 +170,6 @@ The app uses CSS custom properties (variables) for easy theming:
 ## 🔒 API Rate Limits
 
 The free APIs used have generous rate limits, but be mindful of:
-
 - **Quotable.io**: 100 requests per hour
 - **ZenQuotes.io**: No strict limits
 - **Type.fit**: No strict limits
@@ -183,12 +177,9 @@ The free APIs used have generous rate limits, but be mindful of:
 ## 🚨 Troubleshooting
 
 If quotes stop loading:
-
 1. Check your internet connection
 2. Open browser console for error messages
 3. The app will automatically use fallback quotes
 4. Try refreshing the page
 
 Enjoy building and customizing your Daily Motivation app with live API data! 🌟
-
-#
