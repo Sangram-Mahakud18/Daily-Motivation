@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Motivation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Daily Motivation</h1>
+        <button id="theme-toggle" class="theme-toggle">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </header>
+
+      <main>
+        <div class="quote-container">
+          <div id="quote-text" class="quote-text">
+            <span id="typing-text"></span><span class="cursor">|</span>
+          </div>
+          <div class="quote-author" id="quote-author"></div>
+        </div>
+
+        <div class="controls">
+          <button id="new-quote-btn" class="btn primary-btn">New Quote</button>
+        </div>
+
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+          <div class="progress-text">
+            <span id="countdown">10</span>s until next quote
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
