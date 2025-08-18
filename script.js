@@ -175,7 +175,7 @@ function startAutoRefresh() {
             fetchAndDisplayQuote();
             resetTimer();
         }
-    }, 100000); // 10 seconds
+    }, 10000); // 10 seconds
 }
 
 // Reset and start countdown timer
@@ -201,7 +201,7 @@ function resetTimer() {
 
 // Update progress bar and countdown
 function updateProgressBar() {
-    const progress = (countdown / 10) * 100;
+    const progress = (countdown / 20) * 100;
     progressFill.style.width = `${progress}%`;
     countdownElement.textContent = countdown;
 }
@@ -240,5 +240,6 @@ document.addEventListener('visibilitychange', () => {
         startAutoRefresh();
     }
 });
+
 
 
