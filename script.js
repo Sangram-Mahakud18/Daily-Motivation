@@ -34,7 +34,7 @@ const countdownElement = document.getElementById('countdown');
 let currentQuote = null;
 let autoRefreshInterval;
 let countdownInterval;
-let countdown = 10;
+let countdown = 20;
 let isTyping = false;
 let currentApiIndex = 0;
 
@@ -175,7 +175,7 @@ function startAutoRefresh() {
             fetchAndDisplayQuote();
             resetTimer();
         }
-    }, 10000); // 10 seconds
+    }, 100000); // 10 seconds
 }
 
 // Reset and start countdown timer
@@ -240,4 +240,5 @@ document.addEventListener('visibilitychange', () => {
         startAutoRefresh();
     }
 });
+
 
