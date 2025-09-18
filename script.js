@@ -34,7 +34,7 @@ const countdownElement = document.getElementById('countdown');
 let currentQuote = null;
 let autoRefreshInterval;
 let countdownInterval;
-let countdown = 20;
+let countdown = 10;
 let isTyping = false;
 let currentApiIndex = 0;
 
@@ -180,7 +180,7 @@ function startAutoRefresh() {
 
 // Reset and start countdown timer
 function resetTimer() {
-    countdown = 20;
+    countdown = 10;
     updateProgressBar();
     
     // Clear existing countdown
@@ -201,7 +201,7 @@ function resetTimer() {
 
 // Update progress bar and countdown
 function updateProgressBar() {
-    const progress = (countdown / 20) * 100;
+    const progress = (countdown / 10) * 100;
     progressFill.style.width = `${progress}%`;
     countdownElement.textContent = countdown;
 }
@@ -240,6 +240,7 @@ document.addEventListener('visibilitychange', () => {
         startAutoRefresh();
     }
 });
+
 
 
 
